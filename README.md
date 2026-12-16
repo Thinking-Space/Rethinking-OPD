@@ -23,8 +23,10 @@
 
 ## 🎉News
 
+- **[2026-12-16]** [Rethinking OPD](https://arxiv.org/pdf/2604.13016) is honored to be included in [alphaxiv's Top 100 AI Papers of 2026](https://www.alphaxiv.org/abs/2612.the-top-100-ai-papers-in-2026)!
 - **[2026-11-18]** [Rethinking OPD](https://arxiv.org/pdf/2604.13016) has been awarded a Journal-to-Conference (J2C) Certification from TMLR!
 - **[2026-10-14]** [Rethinking OPD](https://arxiv.org/pdf/2604.13016) has been accepted to TMLR!
+- **[2026-09-04]** [One-Shot OPD](https://arxiv.org/pdf/2609.04172), the follow-up to the Rethinking OPD series, finds that OPD is **data-overfed but algorithm-starved**. Check the [GitHub](https://github.com/Thinking-Space/One-Shot-OPD).
 - **[2026-05-27]** [Rethinking OPD](https://arxiv.org/pdf/2604.13016) has been accepted to ICML 2026 FoGen Workshop, see you in Seoul!
 - **[2026-05-26]** Our top-k OPD overlap diagnostics have been merged into [verl](https://github.com/verl-project/verl/pull/6469), adding `distillation/overlap_ratio` and `distillation/overlap_token_advantage` metrics following our token-level analysis.
 - **[2026-05-25]** Our insight on OPD has been adopted in [MiniCPM5-1B](https://github.com/OpenBMB/MiniCPM/tree/minicpm5#what-does-rl--opd-bring).
