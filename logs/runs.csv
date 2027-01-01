@@ -1,0 +1,26 @@
+run_id,setting,student,teacher,figure_or_table,metrics_file
+pskn0w11xe69d8kinxfrs,Qwen3 GRPO teacher - DAPO prompts,Qwen3-1.7B-Base,Qwen3-4B-grpo,"F02, F10, F17",runs/pskn0w11xe69d8kinxfrs/metrics.csv
+jzau0ryimkvwk0k3vx8af,Qwen3 - non-thinking RL math teacher,Qwen3-1.7B,Qwen3-4B-Non-Thinking-RL-Math-Step500,F04,runs/jzau0ryimkvwk0k3vx8af/metrics.csv
+uzwtwouynxl3n00xr1pdq,Qwen3 - non-thinking teacher,Qwen3-1.7B,Qwen3-4B,F04,runs/uzwtwouynxl3n00xr1pdq/metrics.csv
+paper-r1-7b-dapo-teacher,R1-Distill-7B teacher - DAPO,DeepSeek-R1-Distill-Qwen-1.5B,DeepSeek-R1-Distill-Qwen-7B,"F04, F06, F18, F19",runs/paper-r1-7b-dapo-teacher/metrics.csv
+qpyj61fx9fkcojzsilaid,JustRL student - R1-Distill-7B teacher - reverse distillation,JustRL-DeepSeek-1.5B,DeepSeek-R1-Distill-Qwen-7B,F05,runs/qpyj61fx9fkcojzsilaid/metrics.csv
+paper-justrl-dapo-student-topk,JustRL - original DAPO template - Student Top-K,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,"F07, F09, F22",runs/paper-justrl-dapo-student-topk/metrics.csv
+1faxktbrsjuk1lo7zr8je,JustRL · Non-Overlap Top-K,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,F07,runs/1faxktbrsjuk1lo7zr8je/metrics.csv
+fogqiot3ult14mb5h0oe2,Qwen3 - OPD directly from the base model,Qwen3-1.7B-Base,Qwen3-4B,"F08, F21",runs/fogqiot3ult14mb5h0oe2/metrics.csv
+paper-qwen-sft-cold-start,Qwen3 - OPD after an SFT cold start,Qwen3-1.7B-SFT,Qwen3-4B (Non-thinking),"F08, F21",runs/paper-qwen-sft-cold-start/metrics.csv
+paper-justrl-teacher-template,JustRL - DAPO teacher template,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,"F09, F22",runs/paper-justrl-teacher-template/metrics.csv
+5e88cf7yj5cghgjjh3g5t,Qwen3 GRPO teacher - deduplicated DeepMath prompts,Qwen3-1.7B-Base,Qwen3-4B-grpo,F10,runs/5e88cf7yj5cghgjjh3g5t/metrics.csv
+e4gd8j9emzd18j93ul059,JustRL - 10K response length,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,"F11, F12",runs/e4gd8j9emzd18j93ul059/metrics.csv
+hp8w4gu1c9145yfsun5fi,JustRL - 1K response length,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,"F11, F12",runs/hp8w4gu1c9145yfsun5fi/metrics.csv
+tbkb5iqmjtf7qx82irgdv,JustRL - 15K response length,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,"F11, F12",runs/tbkb5iqmjtf7qx82irgdv/metrics.csv
+ujxtkrjcdf4icca2pupmf,JustRL - 3K response length,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,"F11, F12",runs/ujxtkrjcdf4icca2pupmf/metrics.csv
+xaoq77zowqfgnrl0qm4zv,JustRL - 0.5K response length,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,"F11, F12",runs/xaoq77zowqfgnrl0qm4zv/metrics.csv
+j84wabhuopr14m0i8m0a1,JustRL - Top-16 / 7K length group,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,"F12, F16",runs/j84wabhuopr14m0i8m0a1/metrics.csv
+jnexh2839e3xqxr9wjaqb,JustRL · Top-1,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,F16,runs/jnexh2839e3xqxr9wjaqb/metrics.csv
+n03ekna9gbfcmrusxx86g,JustRL · Top-4,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,F16,runs/n03ekna9gbfcmrusxx86g/metrics.csv
+o4jmv1yqieq683xfcs2ra,R1-Distill-14B teacher - 7B student,DeepSeek-R1-Distill-Qwen-7B,DeepSeek-R1-Distill-Qwen-14B,F20,runs/o4jmv1yqieq683xfcs2ra/metrics.csv
+paper-skywork-7b-student,Skywork teacher - R1-Distill-7B student,DeepSeek-R1-Distill-Qwen-7B,Skywork-OR1-Math-7B,F20,runs/paper-skywork-7b-student/metrics.csv
+u3ce5tq0gtlhf6r0fdivj,Qwen3 - non-thinking teacher - F02/F17,Qwen3-1.7B-Base,Qwen3-4B,"F02, F17",runs/u3ce5tq0gtlhf6r0fdivj/metrics.csv
+ga537g0ixaouih5m98i8l,JustRL student - R1-Distill-1.5B teacher - reverse distillation,JustRL-DeepSeek-1.5B,DeepSeek-R1-Distill-Qwen-1.5B,F05,runs/ga537g0ixaouih5m98i8l/metrics.csv
+4f4mgde15pwpnt50wsedy,JustRL teacher - Top-64,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,F16,runs/4f4mgde15pwpnt50wsedy/metrics.csv
+paper-justrl-1.5b-dapo-teacher,JustRL-1.5B teacher - DAPO,DeepSeek-R1-Distill-Qwen-1.5B,JustRL-DeepSeek-1.5B,"F06, F19",runs/paper-justrl-1.5b-dapo-teacher/metrics.csv

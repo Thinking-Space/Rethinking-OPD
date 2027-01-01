@@ -1,0 +1,8 @@
+Teacher: JustRL-1.5B as Teacher
+  correct: n=2828, mean=-0.089598, median=-0.089274, std=0.019477
+  incorrect: n=1451, mean=-0.106001, median=-0.106166, std=0.018010
+  AUROC: 0.733335
+Teacher: R1-Distill-7B as Teacher
+  correct: n=2828, mean=-0.085790, median=-0.081396, std=0.031066
+  incorrect: n=1451, mean=-0.117247, median=-0.112586, std=0.035848
+  AUROC: 0.751061
